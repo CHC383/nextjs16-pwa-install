@@ -15,3 +15,16 @@ The project to demo Next.js v16 integration with @khmyznikov/pwa-install.
 - Build the app: `pnpm build`
 - Start the app: `pnpm start`
 - Open [http://localhost:3000](http://localhost:3000)
+
+## Issue
+
+When running in dev mode, open the website would resulting the following error:
+
+```
+Runtime TypeError
+
+
+currentDirective._$initialize is not a function. (In 'currentDirective._$initialize(part, parent, attributeIndex)', 'currentDirective._$initialize' is undefined)
+```
+
+Prod mode works fine.
